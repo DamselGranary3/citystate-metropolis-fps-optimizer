@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://damselgranary3.github.io/citystate-metropolis-fps-optimizer/sitemap.xml
